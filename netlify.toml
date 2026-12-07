@@ -18,3 +18,14 @@
   for = "/vendor/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# administrace: /admin/ otevře lístek rovnou s přihlášením heslem (bez GitHubu i účtu na Netlify)
+[[redirects]]
+  from = "/admin"
+  to = "/?admin"
+  status = 302
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/?admin"
+  status = 302

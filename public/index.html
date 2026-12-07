@@ -528,7 +528,7 @@ if (document.fonts) document.fonts.ready.then(renderPv);
 (async () => {
   const t = setTimeout(() => $("status").textContent = "Uložené týdny se nenačetly. Úpravy a export fungují i tak.", 10000);
   const db = serverDb();
-  api("/api/admin/me").then(d => setAdmin(!!d.admin)).catch(() => setAdmin(false));
+  api("/api/admin/me").then(d => { setAdmin(!!d.admin); if (!d.admin && new URLSearchParams(location.search).has("admin")){ $("loginForm").hidden = false; $("heslo").focus(); } }).catch(() => setAdmin(false));
   col = db.collection("iveco_tydny"); setRef = db.doc("iveco_nastaveni/hlavni");
   setRef.onSnapshot(s => { if (s.exists){ const d = JSON.parse(JSON.stringify(s.data() || {})); set = {...JSON.parse(JSON.stringify(SET0)), ...d, sk:{...SK0, ...(d.sk||{})}}; if (tab === 9) renderPanel(); renderPv(); } }, () => {});
   let first = true;

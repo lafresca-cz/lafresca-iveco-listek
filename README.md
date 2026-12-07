@@ -3,7 +3,7 @@
 Týdenní jídelní lístek pro IVECO Vysoké Mýto: načtení z Excelu, úpravy, alergeny a export do PDF (A4, A3, k tisku se spadávkou) a PNG (A4, A3, Full HD). Web běží na Netlify, uložené týdny jsou v Netlify Blobs.
 
 - **Lístek:** `https://<adresa-webu>/`. Každý vidí uložené týdny a stáhne si PDF i PNG. Bez přihlášení může lístek upravit a stáhnout, ale neuloží ho.
-- **Úpravy:** tlačítko „Přihlásit pro úpravy“ a heslo. Po přihlášení jde ukládat týdny, mazat je a měnit linie, ceny a texty.
+- **Úpravy (administrace):** `https://<adresa-webu>/admin/` nebo tlačítko „Přihlásit pro úpravy“, přihlášení heslem. GitHub ani účet na Netlify nepotřebuješ. Po přihlášení jde ukládat týdny, mazat je a měnit linie, ceny a texty.
 
 | Část | Soubor |
 | --- | --- |
