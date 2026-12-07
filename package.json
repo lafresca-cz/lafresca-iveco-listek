@@ -1,0 +1,10 @@
+{
+  "name": "lafresca-iveco-listek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "La Fresca – týdenní jídelní lístek IVECO: načtení z Excelu, úpravy, export PDF/PNG (Netlify)",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
